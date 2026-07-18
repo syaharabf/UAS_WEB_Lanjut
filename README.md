@@ -1,4 +1,3 @@
-<img width="1366" height="768" alt="Screenshot from 2026-07-18 08-27-21" src="https://github.com/user-attachments/assets/fab9016a-c9fb-42d0-add3-2d7419d498b9" />
 # Baksopos - Sistem Kasir Berbasis Web Modern
 
 Baksopos adalah aplikasi kasir (Point of Sale) berbasis web yang dirancang untuk mempercepat alur transaksi dan mempermudah pengelolaan pesanan. Proyek ini dibangun menggunakan arsitektur Full-Stack yang memisahkan sisi antarmuka (Frontend) dan pengolahan data (Backend) melalui RESTful API.
